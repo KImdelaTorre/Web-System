@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    nav {
+      background: #333;
+      padding: 10px;
+      position: sticky;
+      top: 0;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: orange;
+    }
+    section {
+      padding: 60px 20px;
+      min-height: 100vh;
+      color: white;
+      background-size: cover;
+      background-position: center;
+    }
+    #home { background-image: url("https://picsum.photos/id/1015/1200/800"); }
+    #about { background-image: url("https://picsum.photos/id/1005/1200/800"); }
+    #products { background-image: url("https://picsum.photos/id/1011/1200/800"); }
+    #gallery { background-image: url("https://picsum.photos/id/1025/1200/800"); }
+    #contact { background-image: url("https://picsum.photos/id/1016/1200/800"); }
+
+    form {
+      margin-top: 20px;
+      background: rgba(0,0,0,0.6);
+      padding: 20px;
+      border-radius: 10px;
+      display: inline-block;
+    }
+    input, textarea, button {
+      width: 300px;
+      padding: 10px;
+      margin: 5px 0;
+    }
+    #thankyou {
+      color: lime;
+      font-weight: bold;
+      display: none;
+      margin-top: 20px;
+    }
+    img.gallery-img {
+      width: 250px;
+      height: auto;
+      margin: 10px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#products">Products</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact Us</a>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h1>Welcome to My Website</h1>
+    <p>This is the homepage.</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h1>About Us</h1>
+    <p>We are a sample company showcasing a simple webpage project.</p>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products">
+    <h1>Our Products</h1>
+    <p>Here are some of our featured products.</p>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery">
+    <h1>Gallery</h1>
+    <p>Check out some images from the web:</p>
+    <img class="gallery-img" src="https://picsum.photos/id/237/400/300" alt="Dog">
+    <img class="gallery-img" src="https://picsum.photos/id/1003/400/300" alt="Nature">
+    <img class="gallery-img" src="https://picsum.photos/id/1012/400/300" alt="Mountain">
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h1>Contact Us</h1>
+    <form onsubmit="showThankYou(event)">
+      <input type="text" placeholder="Name" required><br>
+      <input type="email" placeholder="Email" required><br>
+      <textarea placeholder="Message" required></textarea><br>
+      <button type="submit">Submit</button>
+    </form>
+    <p id="thankyou">✅ Thank you! Your message has been received.</p>
+  </section>
+
+  <script>
+    function showThankYou(event) {
+      event.preventDefault();
+      document.getElementById("thankyou").style.display = "block";
+    }
+  </script>
+</body>
+</html>
